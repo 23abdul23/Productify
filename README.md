@@ -1,152 +1,121 @@
-<div align="center">
+&#x20;\<div align="center">
 
-# Productify
+# ✦ Productify
 
-**Turn any everyday object into a brand.**
+### Turn any everyday object into a brand.
 
-A collaborative website-prototyping project in Figma  
-OpenCode '26 × GeekHaven Design Wing
+**What if the things around you had a story to sell?**
 
-</div>
+A collaborative design experience by
 
----
+**GeekHaven Design Wing**
 
-## About
-
-Every object around you has a story: the stapler on your desk, the umbrella by your door, the mug you can't start your morning without. Productify asks one question:
-
-> *What if this object had its own marketing website?*
-
-Contributors pick an everyday object and design a polished, prototype website around it in Figma: brand identity, landing page, product storytelling and an interactive prototype. Together, the submissions form a growing gallery of imaginary products that feel real.
-
-> **A note on objects:** any everyday object works. You are also welcome to choose a Japanese object if that appeals to you. It is entirely optional.
-
-## What You'll Learn
-
-- Building a brand identity: name, tagline, palette and typography
-- Writing product copy and structuring a landing page
-- Layout, hierarchy, spacing and grid systems
-- Figma components, variants, auto layout and prototyping
-- Designing responsive layouts for desktop and mobile
-- Collaborating on a shared design project
-
-No prior Figma experience is required. Beginners can start with a single hero section and build up from there.
+\</div>
 
 ---
 
-## The 4-Week Roadmap
+## 🚀 What is Productify?
 
-| Week | Phase | Difficulty | What you'll do |
-|:----:|-------|:----------:|----------------|
-| 1 | **Brand Basics** | Easy | Pick an object. Create its brand identity and a moodboard. |
-| 2 | **Landing Page** | Medium | Design a complete landing page for your product (desktop). |
-| 3 | **Interactive Prototype** | Hard | Add components, states, mobile layout and a clickable prototype. |
-| 4 | **Showcase** | Boss | Polish everything into a final case study and join the master gallery. |
+Look around you.
 
-### Weekly Challenges
+The mug sitting on your desk. The umbrella you carry everywhere. The stapler nobody notices. The objects we use every day have stories we rarely stop to think about.
 
-| Week | Challenge |
-|:----:|-----------|
-| 1 | Choose an everyday object and define who it is for and what it promises. |
-| 2 | Tell the object's story: hero, features, social proof and a call to action. |
-| 3 | Make it feel alive: hover states, navigation flows and a mobile version. |
-| 4 | Final polish, a short case study and a unified showcase. |
+**What if you could turn one of them into a brand?**
 
-New issues are released every Monday. Watch the repository so you don't miss them.
+Productify is a collaborative design project where you take an ordinary everyday object and give it an extraordinary identity through branding, storytelling and website design.
+
+From imagining a brand that doesn't exist to designing a website that makes it feel completely real, Productify is all about exploring the creative possibilities hiding in the ordinary.
+
+And no, you don't need to invent the next Apple. Your desk lamp will do just fine.
 
 ---
 
-## Points
+## 🎯 What Will You Explore?
 
-| Label | Points |
-|-------|:------:|
-| Easy | 10 |
-| Medium | 25 |
-| Hard | 50 |
-| Boss | 100 |
-| Bonus (helping others, reviews, feedback) | 5 to 15 |
+Productify is designed to help you discover the different layers of designing a digital product.
 
-Mentors may award extra points for exceptional creativity and originality.
+- 🎨 **Brand Identity** — Give your object a personality through its name, logo, colours and typography.
+- ✍️ **Creative Storytelling** — Figure out what makes your product special and how to communicate it.
+- 🧩 **UI Design** — Build layouts, landing pages and components that bring your brand to life.
+- 📐 **Design Systems** — Explore grids, spacing, visual hierarchy and consistency.
+- 🎞️ **Prototyping** — Add interactions, transitions and delightful details to your designs.
+- 📱 **Responsive Design** — Make your website look and feel great across different screen sizes.
 
----
-
-## How to Contribute
-
-### 1. Set up
-
-- A GitHub account
-- Git installed
-- A free Figma account
-
-### 2. Pick an issue
-
-- Browse issues labelled `opencode`.
-- Choose the weekly challenge.
-- Comment **"I'd like to work on this"** and wait to be assigned.
-- Work done without assignment will not be counted.
-
-### 3. Fork and clone
-
-```bash
-git clone https://github.com/<your-username>/Productify.git
-cd Productify
-git checkout -b <your-username>-<issue-number>
-```
-
-### 4. Design in Figma
-
-- Work in your own Figma file.
-- Follow the shared [Style Guide](guidelines/).
-- Set sharing to **"Anyone with the link can view"**.
-
-### 5. Add your submission
-
-Create a folder:
-
-```
-submissions/week-<n>/<your-username>/
-```
-
-Include:
-
-- `preview.png`: an exported preview of your work.
-- `README.md`: your Figma link, your chosen object, and a short description.
-
-### 6. Commit, push and open a PR
-
-```bash
-git add .
-git commit -m "Week 1: Added brand identity for <object> (#12)"
-git push origin <your-username>-<issue-number>
-```
-
-Open a pull request to `main` using the PR template. Include your preview image and Figma link.
+You don't need to know everything beforehand. Curiosity and a willingness to experiment are more than enough to get started.
 
 ---
 
-## Repo Structure
+## 🗓️ The Productify Journey
 
-```
+Four weeks. One object. An entire brand waiting to be discovered.
+
+| Week | Phase                     | What you'll explore                                                          |
+| :--: | ------------------------- | ---------------------------------------------------------------------------- |
+|  01  | 🎨 Brand Basics           | Choose your object, define its identity and build a moodboard.               |
+|  02  | 🖥️ Landing Page          | Turn your brand into a website with a compelling visual story.               |
+|  03  | 🎞️ Interactive Prototype | Bring your designs to life with components, interactions and mobile layouts. |
+|  04  | ✨ Final Showcase          | Polish your work, document your process and present your finished creation.  |
+
+Each week brings a new creative challenge, building upon what you've explored before.
+
+By the end, you'll have something much more meaningful than a collection of pretty screens: a complete brand experience.
+
+---
+
+## 💡 The Challenge
+
+The idea is simple:
+
+**Pick an everyday object. Make people believe it's a brand worth knowing.**
+
+It could be something sitting right next to you, something you use every day, or even a Japanese object if that catches your interest. The choice is entirely yours.
+
+Think beyond just making things look pretty.
+
+- Who is this product for?
+- What makes it different?
+- What kind of personality does it have?
+- How would it introduce itself to the world?
+- What would make someone want to buy it?
+
+The best designs don't just look good. They make you believe in the story behind them.
+
+---
+
+## 🧰 Tools of the Trade
+
+Our primary playground is **Figma**.
+
+You'll get to explore:
+
+- Auto Layout and reusable components
+- Variants and interactive states
+- Prototyping and transitions
+- Typography, grids and visual hierarchy
+- Responsive layouts
+
+New to Figma? That's perfectly fine. This project is meant to be a place to learn, experiment and improve.
+
+You can find our shared design resources and standards in the [`guidelines/`](guidelines/) directory.
+
+---
+
+## 📂 Repository Structure
+
+Everything in Productify is organised to keep resources, challenges and submissions easy to find.
+
+```text
 Productify/
 │
-├── guidelines/           # Style guide, grids, type and colour rules
+├── guidelines/          # Shared design guidelines and style resources
 │
-├── themes/               # Weekly challenges and prompts
+├── submissions/          # Contributor submissions, organised by week
 │   ├── week-1/
 │   ├── week-2/
 │   ├── week-3/
 │   └── week-4/
 │
-├── submissions/
-│   ├── week-1/           # Brand identities and moodboards
-│   ├── week-2/           # Landing pages
-│   ├── week-3/           # Interactive prototypes
-│   └── week-4/           # Final showcases
-│
-├── master/               # Final combined gallery
-│
-├── docs/
-│   └── Productify-Roadmap.pdf
+├── master/               # Final combined Productify gallery
 │
 ├── CONTRIBUTING.md
 └── README.md
@@ -154,64 +123,97 @@ Productify/
 
 ---
 
-## Style Guide
+## 🌱 How to Contribute
 
-To keep every contribution cohesive, everyone follows a few shared rules:
+We'd love to see what you create!
 
-| Item | Standard |
-|------|----------|
-| Desktop frame | 1440 × 1024 px |
-| Mobile frame | 390 × 844 px |
-| Grid | 12 columns (desktop), 4 columns (mobile) |
-| Spacing | 8 px base unit |
-| Fonts | Google Fonts only, maximum two families |
-| Colour | Defined palette with primary, secondary, neutral and accent |
-| Components | Use Auto Layout, components and variants wherever possible |
-| Naming | `username_object-name_page` |
-| Export | PNG, 2x |
+Getting started is simple:
 
-**Tone:** clean, confident and believable. The goal is a website that could pass for a real product launch.
+1. Choose an everyday object you'd like to turn into a brand.
+2. Explore its identity, audience and story.
+3. Create your designs in Figma, following the shared guidelines.
+4. Export a preview of your work and organise your submission in the appropriate weekly folder.
+5. Include a `README.md` with your brand name, chosen object, a short description and your Figma link.
 
----
+Your submission should follow this structure:
 
-## Rules
+```text
+submissions/
+└── week-<n>/
+    └── <your-username>/
+        ├── preview.png
+        └── README.md
+```
 
-1. Submit original work. No copied templates or stolen brand assets.
-2. One assigned issue at a time per contributor.
-3. Every PR must include a preview image and Figma link.
-4. Stick to the assigned challenge and requirements.
-5. Choose one object per contributor and carry it through all four weeks.
-6. Keep designs appropriate for a shared community gallery.
-7. Be constructive and kind during reviews.
+Make sure your Figma file is accessible through a viewable link.
+
+For more details about contributing, refer to [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ---
 
-## Demo Day
+## 🤖 A Note on AI
 
-At the end of OpenCode, every product goes on show in the Productify gallery.
+Yes, you can use AI. We aren't here to police your tools.
 
-**Awards**
+Use it to brainstorm, explore directions, understand concepts or get unstuck.
 
-- Best Brand Identity
-- Best Landing Page
-- Best Interaction Design
-- Most Creative Product
-- Best Overall Showcase
+But remember:
+
+AI can generate ideas. **You give them meaning.**
+
+AI can suggest layouts. **You develop an eye for design.**
+
+AI can make things faster. **You decide what is worth making.**
+
+Don't settle for the first thing that looks impressive.
+
+Experiment. Question your choices. Try something unusual. Learn to recognise *why* something works instead of simply accepting that it does.
+
+The goal isn't to produce the most AI-generated screens. It's to become a better designer.
 
 ---
 
-## Need Help?
+## 🌱 A Small Note Before You Begin
 
-- Open a Discussion on this repository.
-- Ping mentors in the OpenCode Discord.
-- Explore Figma resources for auto layout, components, variants and prototyping.
+Don't worry about making something perfect on your first attempt.
+
+Some of your ideas will work. Some won't. Some will look completely different from what you imagined.
+
+That's part of the process.
+
+Explore styles you've never tried. Play with colours you wouldn't normally pick. Make weird things. Ask questions. Share your ideas.
+
+You don't have to be an experienced designer to create something worth looking at.
+
+**Every great design starts with someone willing to experiment.**
 
 ---
 
-<div align="center">
+## 💬 A Note for Our Contributors
 
-Made by the GeekHaven Design Wing, IIIT Allahabad
+Thank you for being a part of Productify!
 
-*Every object has a story. Go sell it.*
+Whether you're opening Figma for the first time or have already designed a hundred websites, we're genuinely excited to see what you create.
 
-</div>
+If you ever feel stuck, have a question or simply want a second opinion, don't hesitate to reach out to your mentors. We're here to help you figure things out, explore ideas and make the most of this experience.
+
+Be curious, be experimental and most importantly, enjoy the process.
+
+We can't wait to see the ordinary things you turn into extraordinary brands.
+
+With excitement,
+
+**Your Mentors 🤍**
+Varshini
+Anurag
+— GeekHaven Design Wing, IIIT Allahabad
+
+---
+
+\<div align="center">
+
+### ✦ Every object has a story. Go sell it.
+
+**Happy Designing! 🎨**
+
+\</div>
