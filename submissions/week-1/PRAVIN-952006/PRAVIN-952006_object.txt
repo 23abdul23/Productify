@@ -1,0 +1,21 @@
+=== Personal Introduction ===
+
+Name: Pravin G (GitHub: @PRAVIN-952006)
+Background: 3rd-year M.Tech CSE (Integrated) student at SSN College of Engineering, Chennai. I come primarily from a software engineering background and am exploring product and UI/UX design during OpenCode '26.
+Design Interests: UI/UX design, functional minimalism, clean branding, and everyday ergonomics where form directly supports comfort and usability.
+Inspirations & Styles: Minimalist, distraction-free industrial and digital design — brands that strip away unnecessary weight and clutter while keeping everyday products durable and intuitive.
+
+
+=== Product Discovery ===
+
+1. The What — Your Object
+A lightweight everyday student backpack designed specifically for carrying academic gear without adding unnecessary bulk.
+
+2. The Why — Its Purpose
+Students already carry heavy textbooks, notebooks, laptops, chargers, and water bottles every day. Traditional backpacks are often bulky and poorly balanced on their own, turning a daily commute into shoulder and back strain. This backpack focuses on reducing perceived load so carrying daily essentials feels effortless rather than a burden.
+
+3. The Who — Its Audience
+College and high-school students who commute daily with laptops, books, and study gear — especially students walking across large campuses or taking public transit who need comfort, organization, and durability all day long.
+
+4. The Wow — Its USP
+An ultra-lightweight, weight-distributing build: instead of heavy padding and rigid frames, it uses featherweight weather-resistant fabric, contoured load-balancing straps that pull weight closer to the body's center of gravity, and smart vertical compartments so heavy books and laptops never sag at the bottom of the bag.
