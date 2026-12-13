@@ -1,0 +1,20 @@
+About Me
+Name: Aditya
+GitHub: NotAditya01
+Background: I am a first-year B.Tech CSE (Cybersecurity) student in Pune. Most of my time goes into coding web apps and security projects, so I am newer to formal product design and learning by building.
+Design Interests: Minimalist UI/UX, clean typography, and functional everyday hardware where form actually serves daily use.
+Inspirations: Dieter Rams (less, but better), Nothing's stripped-back product language, and Linear's crisp interface pacing.
+
+Product Discovery
+
+1. The What (My Object)
+A compact 65% mechanical keyboard built for students and developers who carry their setup between dorm rooms, classes, and libraries.
+
+2. The Why (Its Purpose)
+Most mechanical keyboards are either bulky and loud for shared study spaces or cheap and flimsy to type on for long coding sessions. This keyboard solves that trade-off by offering tactile, quiet typing in a durable bag-friendly frame.
+
+3. The Who (Its Audience)
+College students, programmers, and writers who code or take notes for hours every day, travel with a laptop backpack, and care about typing feel without annoying everyone sitting next to them.
+
+4. The Wow (Its USP)
+A hot-swappable, library-quiet switch baseline paired with a snap-on magnetic dust/keycap travel cover that doubles as a tilted laptop/tablet stand. One simple accessory turns a desk keyboard into a genuinely portable daily tool.
