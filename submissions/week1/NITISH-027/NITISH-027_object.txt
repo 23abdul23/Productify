@@ -1,0 +1,26 @@
+NAME: Nitish
+GITHUB: NITISH-027
+
+INTRODUCTION
+
+Second year CSE student in Chennai. I build software, but the part I actually enjoy is how it looks and feels. I have done UI work on my own projects, mostly screens and layouts, and my taste runs towards clean interfaces, soft rounded shapes and type that does not shout. I am here to learn how a real product identity gets built, not just a single screen.
+
+DESIGN INTERESTS
+
+Minimal interfaces, soft palettes, and products that feel calm instead of loud. I like design that looks premium without adding decoration on top of it.
+
+THE WHAT
+
+A mechanical keyboard.
+
+THE WHY
+
+It is the object I touch more than any other. It types, it gives feedback, and a good one makes long hours at a desk less tiring. A bad one makes every mistake feel like your own fault.
+
+THE WHO
+
+Students who type all day, programmers, and anyone writing for hours at a stretch. People who already own a laptop and are choosing one extra thing to carry with them.
+
+THE WOW
+
+A keyboard built around long study sessions instead of gaming. One physical switch that drops it into a quiet mode: the backlight falls to a single warm colour, the keys you actually use in code get bigger legends, and the layout leaves a clear strip on the right for a notebook instead of a numpad. Quiet enough for a hostel room at midnight, tactile enough to type on for three hours.
