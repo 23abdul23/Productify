@@ -1,0 +1,47 @@
+========================================
+PART 1: WHO'S BEHIND THE PIXELS?
+========================================
+
+1. What should we call you?
+Akshat Dubey (GitHub: @dubeyakshat2511-beep)
+
+2. What's your background or experience with design?
+I am a 3rd-year B.Tech Computer Science student and developer building AI-powered web applications and developer tools.
+While my primary background is in software engineering (Python, FastAPI, React, TypeScript), I actively design dark-mode interfaces,
+interactive dashboards, and spatial web experiences for my own products.in simple words i do not have idea about ABCD of design but i would
+like to design the UVXYZ of design.
+
+3. What kind of design do you enjoy exploring?
+I enjoy exploring dark-mode minimalism, clean typography, interactive UI/UX, micro-interactions,
+and spatial/HUD-inspired interfaces where visual hierarchy makes complex data effortless to read.
+
+4. Any designers, brands or creative styles you absolutely love?
+I really admire Nothing's transparent industrial minimalism, Linear's ultra-crisp dark-mode UI and keyboard-first typography, 
+and Teenage Engineering's tactile hardware-meets-software aesthetic.
+
+========================================
+PART 2: PRODUCT DISCOVERY
+========================================
+
+1. The What — Your Object
+A smart, pocket-sized precision torque driver and mechanical multi-tool (working brand concept: "Vektor-01").
+
+2. The Why — Its Purpose
+Whether you are tightening fairing bolts on a motorcycle, working on a car trim panel, or assembling robotics and electronics hardware,
+over-torquing strips threads and under-torquing causes vibration failure. Standard pocket multi-tools give zero feedback, 
+while professional digital torque wrenches are bulky, expensive, and stay locked in a garage toolbox. Vektor-01 brings lab-grade
+precision and haptic torque feedback into an everyday carry (EDC) pocket tool.
+
+3. The Who — Its Audience
+- Motorcycle riders and automotive enthusiasts doing roadside adjustments or weekend garage builds.
+- Robotics, drone, and hardware engineers working with sensitive fasteners, sensors, and enclosures.
+- Everyday carry (EDC) and mechanical gear enthusiasts who appreciate machined metal tools over disposable plastic gadgets.
+
+4. The Wow — Its USP
+- Micro-OLED Telemetry Spine + Haptic Click-Stop: A recessed, scratch-resistant OLED strip built directly into the anodized aluminum
+body displays live torque (in Nm / in-lbs) and fastener angle in real time, triggering a crisp physical haptic pulse and LED flash 
+the exact millisecond your target torque is reached.
+
+- Magnetic Bit-Mag + Companion Garage Log: Holds 6 S2-steel precision hex/Torx bits inside a spring-loaded revolving core, 
+and syncs torque specs and maintenance logs (e.g., motorcycle chain/brake bolt checks or custom machine builds) to a minimal
+mobile/web companion app.
