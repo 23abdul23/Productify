@@ -1,0 +1,36 @@
+﻿PRODUCTIFY - WEEK 1: PRODUCT HUNT
+
+Name: Akshan
+GitHub Username: akshan-14
+
+1. Personal Introduction
+
+Hi, I'm Akshan, a second-year B.Tech student in Information Technology and Business Informatics (ITBI) at IIIT Allahabad. I'm interested in how technology and design come together to make everyday life simpler. I enjoy turning ideas into clean, usable interfaces.
+
+2. Design Experience
+
+I work mainly in Figma, where I've created wireframes, UI layouts and basic prototypes. My experience so far is in digital and UI design through college projects and self-learning. I'm now looking to apply the same design thinking to physical products.
+
+3. Design Interests
+
+I enjoy minimalist UI/UX, user-centred design and clean visual layouts. I'm also interested in functional product design, where form follows how people actually use something.
+
+4. Design Inspirations
+
+Apple, for its simplicity and attention to detail. Dieter Rams, for his principle of "less, but better." Muji, for calm, practical everyday products. Google's Material Design, for its clear and consistent systems.
+
+5. Chosen Everyday Object
+
+A compact, adjustable desk lamp for hostel study desks.
+
+6. Product Purpose
+
+Hostel rooms often have poor or harsh lighting, and bulky lamps take up scarce desk space. This lamp solves both problems. It provides comfortable, eye-friendly light for long study sessions and clamps onto the desk edge or folds flat to save space.
+
+7. Target Audience
+
+College students living in hostels or shared rooms, especially those who study late and have limited desk space. It also suits remote workers and anyone with a small workspace.
+
+8. Unique Selling Point (USP)
+
+Unlike regular desk lamps, this one combines a space-saving clamp-and-fold design with adjustable warm and cool brightness modes (a study mode and a relax mode), at a student-friendly price. It is simple enough to use without instructions.
