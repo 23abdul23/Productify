@@ -1,0 +1,35 @@
+About Me
+
+Name: Mahak Garg
+
+GitHub: mahak01garg
+
+Background: I am a B.Tech Computer Science student at MNNIT Allahabad. I enjoy coding, problem-solving, exploring technology, and learning how useful ideas can be turned into practical products.
+
+Design Interests: Minimalist UI/UX, clean layouts, functional design, and simple products that improve everyday experiences.
+
+Inspirations: Apple's minimalist product design, Google's user-friendly interfaces, and brands that combine simplicity with functionality.
+
+Product Discovery
+
+1. The What (My Object)
+
+A reusable water bottle named LoopBottle, designed for everyday use by students and working professionals.
+
+2. The Why (Its Purpose)
+
+LoopBottle encourages regular hydration while reducing dependence on single-use plastic bottles. It aims to make carrying and using a water bottle convenient throughout the day.
+
+3. The Who (Its Audience)
+
+College students, working professionals, travellers, and anyone looking for a practical reusable bottle for daily use.
+
+4. The Wow (Its USP)
+
+LoopBottle combines a minimal design with practical features:
+- Time markers to encourage regular water intake.
+- A leak-resistant lid for easy carrying.
+- A wide opening for convenient cleaning and refilling.
+- A customizable outer sleeve for better grip and personalization.
+
+Its goal is to turn an ordinary everyday object into a thoughtful, convenient, and personal product.
