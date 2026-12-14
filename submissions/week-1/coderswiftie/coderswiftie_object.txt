@@ -1,0 +1,32 @@
+============================================================
+PART 1: WHO'S BEHIND THE PIXELS
+============================================================
+
+Name / Nickname:
+Srishti (GitHub: @coderswiftie)
+
+Background & Experience:
+I'm a tech student currently exploring UI/UX and product design.
+
+What I Enjoy Exploring:
+I love working with color palettes, branding, motion/animations, and expressive graphics. In particular, I'm drawn to interactive UI/UX—experiences where the user doesn't just read about a product, but gets to feel and explore it right away on page load, scroll, or click (whether through interactive components, visual landscapes, or even playful touches like ASCII art).
+
+Inspirations & Styles I Love:
+I love browsing frontend and UI component showcases like ReactBits and 21st.Lab for interactive micro-interactions, motion-driven storytelling, and bold visual branding.
+
+
+============================================================
+PART 2: PRODUCT DISCOVERY
+============================================================
+
+1. The What — Your Object
+A Smart NFC Bookmark — an ultra-thin, tactile physical bookmark (in matte anodized metal, brushed brass, or heavyweight textured cotton stock) with a tiny embedded NFC chip.
+
+2. The Why — Its Purpose
+Readers love the calm, tactile feel of physical books and want their reading time to stay screen-free. At the same time, it's frustrating to lose flimsy paper bookmarks, forget where you left off across multiple books, or break your focus by picking up your phone mid-chapter just to log pages or save a quote. This bookmark bridges physical reading and digital tracking effortlessly—without bringing screens into the reading experience itself.
+
+3. The Who — Its Audience
+Physical book lovers (paperback and hardcover readers), students, daily commuters, and cozy night readers who enjoy tracking their reading habits or collecting favorite quotes, but don't want phone notifications pulling them out of a good chapter.
+
+4. The Wow — Its USP
+Zero battery, zero screen, and zero charging cables—it looks and feels like a classic minimalist bookmark while your book is open. The experience activates only when you finish reading: one quick tap against your phone opens a companion app to log your reading session, capture and save a favorite passage, or launch an ambient soundscape matched to your book's mood. It turns closing your book into an interactive, mindful ritual.
