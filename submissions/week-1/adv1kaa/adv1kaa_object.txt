@@ -1,0 +1,19 @@
+Name: S Advikaa
+GitHub: adv1kaa
+Background: I'm a first year BE student at Chennai Institute of Technology. I'm new to formal design, but I've made a few posters on Canva for college events and I'm excited to learn Figma and product thinking through Productify.
+Design Interests: UI/UX and minimal design, especially simple interfaces that even people who aren't good with technology can use easily.
+Inspirations: Apple for its simplicity, and Zepto and CRED for their app design.
+
+Product Discovery
+
+1. The What (My Object)
+A pill box, reimagined as a pill reminder app.
+
+2. The Why (Its Purpose)
+Elderly people often forget their daily medicines or take a dose twice, and normal reminder apps are easy for them to miss. Their children, often living in another city, can't tell whether the medicines were taken.
+
+3. The Who (Its Audience)
+Two users: elderly parents (55+) who need a very simple experience, and their children (20-40) living away for studies or work, who set up the app and want peace of mind.
+
+4. The Wow (Its Unique Selling Point)
+Instead of a notification, the app calls the parent in their own language and they press one button to confirm. If a dose is missed, the family gets an alert, and they can set up or change the medicine schedule remotely from their own phone.
