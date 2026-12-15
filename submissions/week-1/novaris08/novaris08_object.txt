@@ -1,0 +1,13 @@
+=== Personal Introduction ===
+
+Name: Adarsh (GitHub: @novaris08)
+Background: Student at IIIT Allahabad, primarily interested in software development and technology. Currently exploring UI/UX and product design through OpenCode '26.
+Design Interests: UI/UX design, minimalism, clean branding, and functional designs that prioritize usability.
+Inspirations & Styles: Modern minimalist designs that combine simplicity, aesthetics and practicality.
+
+=== Product Discovery ===
+
+1. The What(Your Object): A compact physical focus timer.
+2. The Why(Its Purpose): This product provides a simple, distraction-free way to manage time and stay focused.
+3. The Who(Its Audience): Anyone who want to improve productivity and maintain better focus during their daily tasks.
+4. The Wow(Its USP):A minimal physical timer with a rotating dial, visual progress indicator and customizable focus sessions.
