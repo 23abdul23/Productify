@@ -27,7 +27,7 @@ The name TACTORA draws inspiration from the tactile feedback of mechanical keys.
 The brand is positioned for students, developers, and everyday users who value comfort, responsiveness, and functional design.
 
 ## Figma Design
-[View TACTORA — Brand Identity](https://www.figma.com/design/NthUUIsjqGgh9lBEzxO0XQ/TACTORA-%E2%80%93-Brand-Identity?node-id=0-1&t=JKzrdvFyF5gC8dbu-1)
+[View TACTORA — Brand Identity](https://www.figma.com/design/XiLlCbuxALankN7NraMdaj/Untitled?node-id=1-2&t=mjLoJm7zXfY9ktX3-1)
 
 ## Preview
 See `preview.png` in this folder.
