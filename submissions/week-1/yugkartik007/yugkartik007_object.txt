@@ -1,0 +1,56 @@
+=========================================================
+ PRODUCTIFY — WEEK 1 SUBMISSION
+ "Objectively Speaking: The Product Hunt"
+ ==========================================================
+
+Submitted by : yugkartik007 (Yug Singh)
+GitHub username : yugkartik007
+
+---------------------------------------------------------
+👤 WHO IS BEHIND THE PIXELS?
+---------------------------------------------------------
+
+Hello! I'm Yug Singh, a first-year Computer Science & Engineering student at
+MNNIT, Allahabad. I come from an engineering background, so I think in
+systems, logic and clean structure — but Productify is my chance to add the
+creative side to that.
+
+I'm new to design, so I don't bring years of portfolio experience. What I do
+bring is curiosity, an eye for clean engineering, and a strong habit of
+observing small problems in everyday life and wondering how a product could
+solve them better. I want to use Productify to learn branding, identity and
+UI/UX from scratch and turn that into something real.
+
+Design styles I enjoy exploring:
+- Minimalism — clean lines, quiet colour palettes, lots of breathing space.
+- Bold modern branding — strong typography and a single confident idea.
+- Experimental visuals — surprising shapes and unexpected textures.
+
+Designers & brands I love:
+- Paul Rand (Pentagram) — for turning abstract ideas into timeless logos.
+- Apple — for obsessive attention to detail and honest, simple storytelling.
+- Bang & Olufsen — for blending industrial design with premium craft.
+
+---------------------------------------------------------
+🔍 MY EVERYDAY OBJECT: SUNGLASSES
+---------------------------------------------------------
+
+1. The What — My Object
+Sunglasses — a small wearable that mixes eye protection with fashion.
+
+2. The Why — Its Purpose
+They block UV radiation and glare in strong sun. But everyday pairs are
+mass-produced, snap easily, feel uncomfortable, and offer weak UV care.
+
+3. The Who — Its Audience
+Students and urban commuters who spend long hours outside and care about
+both style and practicality — not just looks.
+
+4. The Wow — Its USP
+Repairable, modular frames (swap temples, nose pads and lenses) made from
+recycled ocean plastic, with a take-back program for old frames. A pair you
+fix, not throw away.
+
+---------------------------------------------------------
+One object. Five weeks. A whole product experience. 🚀
+=========================================================
