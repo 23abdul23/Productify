@@ -1,0 +1,13 @@
+﻿Designer Introduction
+---------------------
+Name: Daksh Agrawal (@IntellectDaksh)
+Background: 1st Year CS (AI & ML) student at ATLAS SkillTech University, learning UI/UX and product thinking alongside software engineering.
+Design Interests: Minimalist product interfaces, clean typography, dark-mode developer tools, and tactile hardware-inspired UI.
+Inspiration: Braun industrial minimalism, Teenage Engineering, and Linear's crisp interface design.
+
+Product Selection
+-----------------
+Chosen Everyday Object: Smart Hostel Desk Lamp
+Why This Object: Every student and developer spends late nights studying or coding under harsh overhead hostel lights. A compact desk lamp with warm-to-cool color temperature presets, a gentle Pomodoro focus pulse, and a built-in USB-C charging base solves a real daily pain point.
+Target Audience: College students, late-night coders, and remote workers with compact desks.
+Core Problem Solved: Reduces eye strain during late-night study sessions while keeping desk cables minimal.
