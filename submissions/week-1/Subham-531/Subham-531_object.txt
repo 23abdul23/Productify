@@ -1,0 +1,14 @@
+Introduction
+Call me Subham. I am a B.Tech CSE student at Chandigarh University, interested in UI/UX and clean minimal design.
+
+The What
+A smart hostel laundry bag.
+
+The Why
+Students lose track of laundry given for washing. This bag helps organise clothes and remember what was sent.
+
+The Who
+Hostel students who send laundry every week.
+
+The Wow
+Separate compartments for colours and whites, a wash-count tracker, and a QR tag linked to a simple checklist.
